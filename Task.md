@@ -1,18 +1,18 @@
-1. Напишите 10-15 тест-кейсов для тестирования сервиса http://www.tarifer.ru/calculator
+**1. Напишите 10-15 тест-кейсов для тестирования сервиса http://www.tarifer.ru/calculator**
 
-Тест-кейс #1
+**Тест-кейс #1**
 
-yteyuteyuteyuteuyteyuteyutyutruytyty
+_yteyuteyuteyuteuyteyuteyutyutruytyty_
 
-Тест-кейс #2
+**Тест-кейс #2**
 
-kjgjlhgjhfkjfhykjhfkjhfjkhjhfjk
+_kjgjlhgjhfkjfhykjhfkjhfjkhjhfjk_
 
-2. Укажите id элемента выпадающего списка "Оператор" на https://tarifer.ru/calculator
+**2. Укажите id элемента выпадающего списка "Оператор" на https://tarifer.ru/calculator**
 
-3. Напишите SQL запрос, который, выводит имена людей из базы данных старше 30 лет
+**3. Напишите SQL запрос, который, выводит имена людей из базы данных старше 30 лет**
 
-SELECT
- name
-FROM people
-WHERE age>30
+_SELECT_
+ _name_
+_FROM people_
+_WHERE age>30_
