@@ -20,3 +20,10 @@ kjgjlhgjhfkjfhykjhfkjhfjkhjhfjk
 Тест-кейс #14
 Тест-кейс #15
 
+
+3. Напишите SQL запрос, который, выводит имена людей из базы данных старше 30 лет
+
+SELECT
+ name
+FROM people
+WHERE age>30
