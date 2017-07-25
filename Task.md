@@ -10,6 +10,8 @@ _kjgjlhgjhfkjfhykjhfkjhfjkhjhfjk_
 
 ### **2. Укажите id элемента выпадающего списка "Оператор" на https://tarifer.ru/calculator**
 
+_id="select2-operator-zq-container"_
+
 ### **3. Напишите SQL запрос, который, выводит имена людей из базы данных старше 30 лет**
 
 _SELECT_
